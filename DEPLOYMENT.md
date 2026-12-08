@@ -1,0 +1,1 @@
+GitHub Pages deployment is automated from the main branch.
